@@ -1,0 +1,14 @@
+{
+  "name": "manga-backup-converter",
+  "version": "1.0.0",
+  "description": "Convert Mihon, Tachiyomi, Suwayomi, Paperback and Aidoku backups to CSV, JSON or Markdown",
+  "type": "module",
+  "bin": { "manga-backup": "bin/manga-backup.js" },
+  "exports": "./src/index.js",
+  "files": ["src", "bin"],
+  "engines": { "node": ">=18" },
+  "keywords": ["tachiyomi", "mihon", "suwayomi", "paperback", "aidoku", "tachibk", "pas4", "aib", "manga", "backup", "converter"],
+  "homepage": "https://projectexia.com/",
+  "repository": { "type": "git", "url": "git+https://github.com/tronschell/manga-backup-converter.git" },
+  "license": "MIT"
+}
