@@ -1,5 +1,7 @@
 <p align="center"><a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=manga-backup-converter"><img src="assets/header.png" alt="Manga Backup Converter"></a></p>
 
+<p align="center">Convert Mihon, Tachiyomi, Suwayomi, Paperback and Aidoku backups to CSV, JSON or Markdown</p>
+
 <p align="center">
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=manga-backup-converter#download"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/get-exia-dark.svg"><img src="assets/get-exia-light.svg" height="56" alt="Get Exia"></picture></a>
   <a href="https://projectexia.com/?utm_source=github&utm_medium=listing&utm_campaign=home&utm_content=manga-backup-converter"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/website-dark.svg"><img src="assets/website-light.svg" height="56" alt="Website"></picture></a>
